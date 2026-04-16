@@ -81,6 +81,7 @@ This project is licensed under the GPL-3.0 license - see the [LICENSE](LICENSE) 
 - \[NIPS'22\] Conﬁdent Adaptive Language Modeling - \[[PDF](https://proceedings.neurips.cc/paper_files/paper/2022/file/6fac9e316a4ae75ea244ddcef1982c71-Paper-Conference.pdf)\] \[[Code](https://github.com/google-research/t5x/tree/main/t5x/contrib/calm)\]
 
 ## Speculative Decoding
+- \[arXiv'26\] MineDraft: A Framework for Batch Parallel Speculative Decoding - \[[PDF](https://arxiv.org/abs/2603.18016)\] \[[Code](https://github.com/electron-shaders/MineDraft)\]
 - \[ICLR'25\] SWIFT: On-the-Fly Self-Speculative Decoding for LLM Inference Acceleration - \[[PDF](http://arxiv.org/abs/2410.06916)\] \[[Code](https://github.com/hemingkx/SWIFT)\]
 - \[arXiv'25\] QuantSpec: Self-Speculative Decoding with Hierarchical Quantized KV Cache - \[[PDF](http://arxiv.org/abs/2502.10424)\]
 - \[arXiv'25\] DuoDecoding: Hardware-aware Heterogeneous Speculative Decoding with Dynamic Multi-Sequence Drafting - \[[PDF](http://arxiv.org/abs/2503.00784)\] \[[Code](https://github.com/KaiLv69/DuoDecoding)\]
