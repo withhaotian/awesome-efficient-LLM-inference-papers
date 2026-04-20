@@ -88,6 +88,9 @@ This project is licensed under the GPL-3.0 license - see the [LICENSE](LICENSE) 
 - \[NIPS'24\] Kangaroo: Lossless Self-Speculative Decoding for Accelerating LLMs via Double Early Exiting - \[[PDF](https://proceedings.neurips.cc/paper_files/paper/2024/file/16336d94a5ffca8de019087ab7fe403f-Paper-Conference.pdf)\] \[[Code](https://github.com/Equationliu/Kangaroo)\]
 
 ## Model Compression / Quantization
+
+- **OneComp** (arXiv 2026) — Unified PTQ pipeline. [[Paper](https://arxiv.org/abs/2603.28845)] [[Code](https://github.com/FujitsuResearch/OneCompression)]
+- **QEP** (NeurIPS 2025) — Error propagation PTQ. [[Paper](https://openreview.net/forum?id=a3l3K9khbL)]
 - \[arXiv'25\] 2SSP: A Two-Stage Framework for Structured Pruning of LLMs - \[[PDF](http://arxiv.org/abs/2501.17771)\]
 - \[arXiv'24\] AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration - \[[PDF](https://arxiv.org/abs/2306.00978)\] \[[Code](https://github.com/mit-han-lab/llm-awq)\]
 - \[arXiv'24\] Exploring post-training quantization in llms from comprehensive study to low rank compensation - \[[PDF](https://arxiv.org/abs/2303.08302)\]
